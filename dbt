@@ -1,0 +1,5 @@
+#!/bin/bash
+# 이 폴더에서 ./dbt <명령> 으로 부른다. 사용 기록 전송을 끈다.
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+export DBT_PROFILES_DIR="$PWD" DBT_SEND_ANONYMOUS_USAGE_STATS=false DO_NOT_TRACK=1
+exec .venv/bin/dbt "$@"

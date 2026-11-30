@@ -1,0 +1,8 @@
+practice:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: practice.duckdb
+      schema: main
+      threads: 1
